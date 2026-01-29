@@ -12,7 +12,9 @@ Le projet vise la performance et la basse latence.
 
 | Fichier | Description |
 | :--- | :--- |
-| `HARDBEAT-PRO.html` | Le point d'entrée. Contient la structure DOM et le chargement des scripts. |
+| `index.html` | **Le Hub.** La page d'accueil (vitrine) avec les démos et les liens vers l'app. |
+| `HARDBEAT-PRO.html` | **L'Application.** Le cœur du système. C'est ici que tourne le séquenceur. |
+| `manual.html` | **La Documentation.** Le manuel utilisateur complet (Handbook) pour les musiciens. |
 | `css/styles.css` | (Intégré ou séparé) Le style "Dark Techno", gestion des LEDs et grilles CSS. |
 | `js/audio.js` | **Le Moteur Sonore.** Gestion du contexte Audio, Oscillateurs, FX, Distorsion. |
 | `js/logic.js` | **Le Séquenceur.** Boucle temporelle (`setTimeout`), gestion des arrays, UI updates. |

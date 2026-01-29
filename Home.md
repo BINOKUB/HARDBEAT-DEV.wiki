@@ -16,7 +16,8 @@ Le projet vise la performance et la basse latence.
 | `css/styles.css` | (Intégré ou séparé) Le style "Dark Techno", gestion des LEDs et grilles CSS. |
 | `js/audio.js` | **Le Moteur Sonore.** Gestion du contexte Audio, Oscillateurs, FX, Distorsion. |
 | `js/logic.js` | **Le Séquenceur.** Boucle temporelle (`setTimeout`), gestion des arrays, UI updates. |
-| `js/presets.js` | **La Base de Données.** Contient les objets JSON des morceaux. |
+| `js/presets.js` | **La Base de Données.** Contient les objets JSON des morceaux (Factory Presets). |
+| `js/storage.js` | **Le Système de Sauvegarde.** Gère le `localStorage` pour sauver/charger les sessions utilisateur. |
 | `js/recorder.js` | **L'Export.** Capture le flux Master pour générer des fichiers .WAV. |
 | `generators/*.html` | Outils internes pour générer le code des presets (Accents, Polyrythmie). |
 

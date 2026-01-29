@@ -2,7 +2,7 @@
 
 **Hardbeat Pro** est une workstation techno basée sur le navigateur (Browser-based DAW) spécialisée dans le style Hardgroove. Elle est construite entièrement en **Vanilla JavaScript (ES6)**, HTML5 et CSS3, sans aucune dépendance externe (No Framework).
 
-## 🚀 Philosophie du Code
+##  Philosophie du Code
 Le projet vise la performance et la basse latence.
 - **Zéro Framework :** Pas de React, Vue ou Angular. Accès direct au DOM.
 - **Web Audio API Native :** Pas de Tone.js ou Howler. Nous manipulons les oscillateurs bruts.
